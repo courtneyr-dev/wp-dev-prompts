@@ -391,7 +391,7 @@ jobs:
 
       - name: Notify on failure
         if: contains(needs.*.result, 'failure')
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             // Create an issue if nightly tests fail
